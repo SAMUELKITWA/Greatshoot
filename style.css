@@ -37,7 +37,10 @@ body {
     line-height: 1.6;
 
 }
-
+h1{
+    font-family: 'Allura', cursive;
+    color: #FFFFFF;
+}
 
 a {
     text-decoration: none;
@@ -206,14 +209,17 @@ a {
 
 .header-brand h2 {
 
-    font-family: 'Allura', cursive;
+    font-family: 'Monsterrat', cursive;
 
     font-size: 55px;
 
     font-weight: 400;
 
-    color: #FFFFFF;
+    color: #EAEAEA;
 
+}
+.hero-introduction p {
+    font-family: 'Allura', cursive;
 }
 
 .header-brand span {
